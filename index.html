@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ToDo List</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="todoapp">
+            <form id="js-form" class="form">
+                <input id="js-form-input" class="new-todo" type="text" placeholder="何をしますか？" />
+                <button type="submit" class="save-button">保存</button>
+            </form>
+            <div id="js-todo-list" class="todo-list"></div>
+            <footer class="footer">
+                <span id="js-todo-count">全てのタスク： 0 完了済み：0 未完了：0</span>
+            </footer>
+        </div>
+        <script src="index.js" type="module"></script>
+    </body>
+
+</html>
